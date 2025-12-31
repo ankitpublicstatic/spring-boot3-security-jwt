@@ -1,4 +1,4 @@
-package com.ankit.config;
+package com.ankit.dto;
 
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
